@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shatadal Mahato | CSBS Portfolio & Appointment</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Icons er jonno FontAwesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">Shatadal<span>.</span></div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="#appointment" class="btn-nav">Book Appointment</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="tag">Hello, I'm</p>
+      <h1>Shatadal Mahato</h1>
+      <h2>B.Tech in Computer Science & Business Systems (CSBS) | Python & AI Developer</h2>
+      <p class="bio">
+        Based in Purulia, West Bengal. Bridging core computer science engineering with 
+        business analytics, AI-driven web applications, and strategic problem solving.
+      </p>
+
+      <!-- Direct Action Buttons -->
+      <div class="hero-buttons">
+        <a href="#appointment" class="btn-primary"><i class="fa-regular fa-calendar-check"></i> Book Appointment</a>
+        <!-- Tomar 10-digit phone number bosiye dio -->
+        <a href="tel:+919876543210" class="btn-call"><i class="fa-solid fa-phone"></i> Call Now</a>
+        <a href="https://wa.me/919876543210?text=Hello%20Shatadal,%20I%20visited%20your%20website." target="_blank" class="btn-whatsapp">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+      </div>
+
+      <!-- All Social Links -->
+      <div class="social-links">
+        <a href="https://github.com/shata2468" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/shatadal-mahato-74b72a2a5/" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://instagram.com/sotu.07/" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="mailto:shatadalmahato24
+        688@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Details Section -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <div class="about-card">
+        <h3>Education</h3>
+        <p>B.Tech in Computer Science and Business Systems (2027 Batch)<br>Asansol Engineering College (MAKAUT)</p>
+      </div>
+      <div class="about-card">
+        <h3>Location</h3>
+        <p>Purulia, West Bengal, India</p>
+      </div>
+      <div class="about-card">
+        <h3>Core Strengths</h3>
+        <p>Python, Machine Learning, Web Development, Business Strategy & Analytics</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section dark-bg">
+    <h2 class="section-title">Tech Stack & Skills</h2>
+    <div class="skills-container">
+      <span class="skill-badge">Python</span>
+      <span class="skill-badge">HTML5 & CSS3</span>
+      <span class="skill-badge">JavaScript</span>
+      <span class="skill-badge">OpenCV & NumPy</span>
+      <span class="skill-badge">Business Analytics</span>
+      <span class="skill-badge">Git & GitHub</span>
+      <span class="skill-badge">Generative AI</span>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>AEC AI Complaint Management System</h3>
+        <p>An AI-assisted web application built to streamline and categorize student and campus complaints efficiently.</p>
+      </div>
+      <div class="project-card">
+        <h3>Glyph Matrix Art Generator</h3>
+        <p>A Python visual rendering tool using OpenCV, NumPy, and Pygame to convert images into stylized glyph matrix animations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment & Direct Contact Section -->
+  <section id="appointment" class="section dark-bg">
+    <h2 class="section-title">Schedule an Appointment</h2>
+    <p class="section-subtitle">Time slot select kore confirm korle amar WhatsApp-e direct booking request chole asbe.</p>
+
+    <div class="booking-wrapper">
+      <!-- Booking Form -->
+      <form id="bookingForm" class="booking-form">
+        <input type="text" id="visitorName" placeholder="Your Full Name" required />
+        <input type="tel" id="visitorPhone" placeholder="Your Phone / WhatsApp Number" required />
+        <input type="date" id="bookingDate" required />
+        <select id="bookingMode" required>
+          <option value="">Select Call Type</option>
+          <option value="WhatsApp Audio/Video Call">WhatsApp Audio / Video Call</option>
+          <option value="Normal Phone Call">Normal Phone Call</option>
+          <option value="Google Meet">Google Meet</option>
+        </select>
+        <select id="bookingSlot" required>
+          <option value="">Select Time Slot (IST)</option>
+          <option value="10:00 AM - 10:30 AM">10:00 AM - 10:30 AM</option>
+          <option value="05:00 PM - 05:30 PM">05:00 PM - 05:30 PM</option>
+          <option value="07:00 PM - 07:30 PM">07:00 PM - 07:30 PM</option>
+        </select>
+        <textarea id="bookingTopic" rows="3" placeholder="Ki bishoye kotha bolte chao?" required></textarea>
+        <button type="submit" class="btn-whatsapp full-width">
+          <i class="fa-brands fa-whatsapp"></i> Confirm via WhatsApp
+        </button>
+      </form>
+
+      <!-- Quick Direct Contact Card -->
+      <div id="contact" class="cal-embed-box">
+        <h3>Direct Contact & Socials</h3>
+        <p>Emergency ba instant kotha bolar dorkar hole direct call ba message korte paro:</p>
+        
+        <div class="contact-list">
+          <a href="tel:+919647720547" class="contact-item">
+            <i class="fa-solid fa-phone"></i> +91 9647720547 (Direct Call)
+          </a>
+          <a href="https://wa.me/919647720547" target="_blank" class="contact-item">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp Chat / Call
+          </a>
+          <a href="mailto:YOUR_EMAIL@gmail.com" class="contact-item">
+            <i class="fa-solid fa-envelope"></i> shatadalmahato24688@gmail.com
+          </a>
+          <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank" class="contact-item">
+            <i class="fa-brands fa-linkedin"></i> LinkedIn Profile
+          </a>
+          <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" class="contact-item">
+            <i class="fa-brands fa-github"></i> GitHub Repositories
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Quick Call & WhatsApp Buttons (Bottom Right) -->
+  <div class="floating-actions">
+    <a href="tel:+919647720547" class="float-btn call-float" title="Call Now">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+    <a href="https://wa.me/919647720547?text=Hi%20Shatadal!" target="_blank" class="float-btn wa-float" title="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Shatadal Mahato | B.Tech CSBS | Purulia, West Bengal</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
