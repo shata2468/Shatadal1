@@ -14,7 +14,6 @@ document.getElementById("bookingForm").addEventListener("submit", function (e) {
   const slot = document.getElementById("bookingSlot").value;
   const topic = document.getElementById("bookingTopic").value;
 
-  // Ekhane 9876543210-er jaygay tomar asol 10-digit WhatsApp number bosiye dio
   const myWhatsAppNumber = "919647720547";
 
   const message = `Hello Shatadal, I want to book an appointment.%0A%0A` +
@@ -27,4 +26,17 @@ document.getElementById("bookingForm").addEventListener("submit", function (e) {
 
   const whatsappURL = `https://wa.me/${myWhatsAppNumber}?text=${message}`;
   window.open(whatsappURL, "_blank");
+});
+
+// Desktop/Laptop-e Call button click korle number copy hoye alert dekhabe, Mobile-e direct call lagbe
+document.querySelectorAll('a[href^="tel:"]').forEach(btn => {
+  btn.addEventListener('click', function (e) {
+    const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+    if (!isMobile) {
+      e.preventDefault();
+      const phoneNumber = this.getAttribute('href').replace('tel:', '');
+      navigator.clipboard.writeText(phoneNumber);
+      alert("Phone number copied: " + phoneNumber + "\nCall from your mobile phone.");
+    }
+  });
 });
